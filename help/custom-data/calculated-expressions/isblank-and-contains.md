@@ -1,6 +1,6 @@
 ---
 title: Utiliser les expressions ISBLANK et CONTAINS
-description: Découvrez comment utiliser et créer les expressions ISBLANK et CONTAINS dans un champ calculé dans Adobe [!DNL Workfront].
+description: Découvrez comment utiliser et créer les expressions ISBLANK et CONTAINS dans un champ calculé d'Adobe [!DNL Workfront].
 feature: Custom Forms
 type: Tutorial
 role: Admin, Leader, User
@@ -62,19 +62,19 @@ ISBLANK({description})
 
 L’expression de texte CONTAINS inclut le nom de l’expression, le mot ou l’expression que vous recherchez et le champ à rechercher.
 
-**CONTAINS(« phrase »,{fields})**
+**CONTAINS(« expression »,{fields})**
 
 Veillez à placer des guillemets autour du mot ou de l’expression que vous recherchez, sinon l’expression ne sera pas valide.
 
 Dans l’exemple ci-dessus (vous recherchez « événement caritatif » dans la description du projet), l’expression serait :
 
-**CONTAINS(« charity event »,{description})**
+**CONTAINS(« événement caritatif »,{description})**
 
 ![Équilibreur de charge de travail avec rapport d’utilisation](assets/isblank04.png)
 
-**Remarque** : l’expression CONTAINS est sensible à la casse. Par exemple, si « Événement Caritatif » est mis en majuscules dans le champ de description, mettez cette expression en majuscules dans l’expression.
+**Remarque** : l’expression CONTAINS respecte la casse. Par exemple, si « Événement Caritatif » est mis en majuscules dans le champ de description, mettez cette expression en majuscules dans l’expression.
 
-**CONTAINS(« Événement caritatif »,{description})**
+**CONTAINS(« Événement Caritatif »,{description})**
 
 Les expressions ISBLANK et CONTAINS sont toutes deux utiles pour vérifier la présence d’une valeur. Cependant, il peut s’avérer plus utile de connaître la valeur, de la voir réellement ou d’avoir une sorte de descripteur pour fournir une meilleure information.
 
