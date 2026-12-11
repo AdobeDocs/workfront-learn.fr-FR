@@ -52,7 +52,7 @@ Les personnes propriétaires de produits possèdent le produit et ont une vision
 Les personnes maîtresses Scrum aident l’équipe à accomplir son travail en trouvant les ressources nécessaires et en créant un consensus au sein de l’équipe pour que le travail soit accompli de la manière la plus efficace possible. Elles facilitent aussi la communication et le consensus tout au long du processus.
 
 
-### Membres d&#39;équipe
+### Membres de l’équipe
 
 Une équipe est généralement interfonctionnelle et ses membres ont des fonctions et des compétences variées. Elles sont chargés de la planification, de l’exécution et de la livraison des incréments de produits. Elles tireront partie d’un emplacement physique commun ou d’un accès à des outils permettant une collaboration rapide et facile, à la fois entre elles tout au long de la journée et dans leurs réunions « stand-up » quotidiennes d’équipe.
 
@@ -115,6 +115,6 @@ Au fur et à mesure que l’équipe répond aux trois questions principales lor
 
 ### Graphique d&#39;avancement
 
-Un graphique d’avancement peut être utilisé pour  si l’équipe termine les stories à un rythme suffisamment rapide, appelé « vélocité ». Les graphiques d’avancement peuvent être utilisés pour des itérations individuelles ou pour l’ensemble de la version du produit.
+Un graphique d’avancement peut être utilisé pour surveiller si l’équipe termine les stories à un rythme suffisamment rapide, appelé « vélocité ». Les graphiques d’avancement peuvent être utilisés pour des itérations individuelles ou pour l’ensemble de la version du produit.
 
 ![Graphique d&#39;avancement](assets/burndown-01.png)
